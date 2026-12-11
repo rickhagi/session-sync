@@ -1,6 +1,6 @@
 {
-  "name": "claude-skills",
-  "description": "実行中の他のセッションの状況をまとめる sync などの skill 集",
+  "name": "session-sync",
+  "description": "実行中の他の Claude Code セッションの状況を聞いて、1つにまとめる",
   "version": "0.1.0",
   "author": { "name": "Riku" }
 }
