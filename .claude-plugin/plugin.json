@@ -1,0 +1,6 @@
+{
+  "name": "claude-skills",
+  "description": "実行中の他のセッションの状況をまとめる sync などの skill 集",
+  "version": "0.1.0",
+  "author": { "name": "Riku" }
+}
